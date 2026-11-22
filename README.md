@@ -97,7 +97,7 @@
 ---
 
 <p align="center">
-  <i>“Code is where creativity meets logic.”</i> ✨
+  <i>“Code is where creativity meets logic.”</i> ✨ 
 </p>
 
 <img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer&fontColor=61DAFB" />
