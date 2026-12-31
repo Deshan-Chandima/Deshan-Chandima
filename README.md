@@ -94,7 +94,19 @@
   <img width="100%" alt="Contribution Graph" src="https://ghchart.rshah.org/61DAFB/Deshan-Chandima" />
 </p>
 
----
+![Coding Animation](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
+
+## 📊 My 3D Contribution Graph
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/Deshan-Chandima/Deshan-Chandima/main/profile-3d-contrib/profile-night-green.svg" 
+    alt="3D GitHub Contributions" 
+    height="400px" 
+    style="width: auto;" 
+  />
+</p>
+
+![Coding Animation](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
 
 <p align="center">
   <i>“Code is where creativity meets logic.”</i> ✨ 
