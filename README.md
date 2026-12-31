@@ -75,15 +75,27 @@
 
 ---
 
-<h3 align="center">📊 GitHub Statistics</h3>
+## 📊 GitHub Stats
 
 <p align="center">
-  <img height="195" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Deshan-Chandima&theme=react&show_icons=true&hide_border=false&card_width=495" />
-  <img height="195" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deshan-Chandima&layout=compact&langs_count=8&theme=react&hide_border=false&custom_title=Most%20Used%20Languages&include_orgs=true&card_width=495" />
+  <table>
+    <tr>
+      <td>
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=Deshan-Chandima&show_icons=true&theme=radical" alt="GitHub Stats" />
+      </td>
+      <td>
+        <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=Deshan-Chandima&theme=radical" alt="GitHub Streak" />
+      </td>
+    </tr>
+  </table>
 </p>
 
 <p align="center">
-  <img width="495" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Deshan-Chandima&theme=react&hide_border=false" />
+  <img 
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Deshan-Chandima&layout=compact&theme=radical" 
+    alt="Top Languages"
+    width="400"
+  />
 </p>
 
 ---
